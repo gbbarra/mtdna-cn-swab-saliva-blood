@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the article and this archive."
 title: "Code and per-run data for: Buccal swabs carry more mitochondrial DNA than blood: a within-study comparison of public sequencing data"
-version: 1.0.1
+version: 1.0.2
 license: MIT
 doi: 10.5281/zenodo.25606318
 authors:
+  - {family-names: Barra, given-names: Gustavo Barcelos, affiliation: "Sabin Diagnóstico e Saúde"}
   - {family-names: Pessoa, given-names: Nara Diniz Soares, affiliation: "Sabin Diagnóstico e Saúde"}
   - {family-names: Sgardioli, given-names: Ilária Cristina, affiliation: "Sabin Diagnóstico e Saúde"}
   - {family-names: Benício, given-names: Rosenelle Araújo, affiliation: "Sabin Diagnóstico e Saúde"}
@@ -12,4 +13,3 @@ authors:
   - {family-names: Torres, given-names: Milena Barboza, affiliation: "Sabin Diagnóstico e Saúde"}
   - {family-names: Jácomo, given-names: Rafael Henriques, affiliation: "Sabin Diagnóstico e Saúde"}
   - {family-names: Nery, given-names: Lídia Freire Abdalla, affiliation: "Sabin Diagnóstico e Saúde"}
-  - {family-names: Barra, given-names: Gustavo Barcelos, affiliation: "Sabin Diagnóstico e Saúde"}

@@ -3,18 +3,52 @@
   "upload_type": "software",
   "description": "<p>Analysis code and per-run data for a study of mitochondrial DNA copy number (mtDNA-CN) in buccal swab, saliva, and blood, estimated from public sequencing data (Sequence Read Archive, European Nucleotide Archive, and Genome in a Bottle). The archive contains (1) the within-study cohort: 8 exome, targeted, and whole-genome studies that sequenced at least 2 sample types (55 swab, 12 saliva, and 120 blood samples); (2) the between-study cohort: per-run read counts and mtDNA-CN for 657 short-read whole-genome runs (506 analyzed samples from 18 studies); (3) the read-sampling and competitive read-assignment scripts; and (4) the scripts that reproduce the statistics, tables, and figures of the manuscript from the per-run data.</p>",
   "creators": [
-    {"name": "Pessoa, Nara Diniz Soares", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Sgardioli, Ilária Cristina", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Benício, Rosenelle Araújo", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Gama, Lorena de Melo", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Torres, Milena Barboza", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Jácomo, Rafael Henriques", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Nery, Lídia Freire Abdalla", "affiliation": "Sabin Diagnóstico e Saúde"},
-    {"name": "Barra, Gustavo Barcelos", "affiliation": "Sabin Diagnóstico e Saúde"}
+    {
+      "name": "Barra, Gustavo Barcelos",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Pessoa, Nara Diniz Soares",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Sgardioli, Ilária Cristina",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Benício, Rosenelle Araújo",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Gama, Lorena de Melo",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Torres, Milena Barboza",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Jácomo, Rafael Henriques",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    },
+    {
+      "name": "Nery, Lídia Freire Abdalla",
+      "affiliation": "Sabin Diagnóstico e Saúde"
+    }
   ],
-  "keywords": ["mitochondrial DNA copy number", "buccal swab", "saliva", "blood", "whole-genome sequencing", "exome sequencing", "pre-analytical variation", "sample type", "NUMT"],
+  "keywords": [
+    "mitochondrial DNA copy number",
+    "buccal swab",
+    "saliva",
+    "blood",
+    "whole-genome sequencing",
+    "exome sequencing",
+    "pre-analytical variation",
+    "sample type",
+    "NUMT"
+  ],
   "license": "MIT",
   "access_right": "open",
   "language": "eng",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
