@@ -129,8 +129,8 @@ ax.axvline(2e5,color=INK2,lw=.6); ax.text(2.3e5,1.7,"this study",fontsize=6.3,co
 ax.set_xscale("log"); ax.set_ylim(0,2); ax.set_xlabel("Mapped reads"); ax.set_ylabel("Technical SD (log mtDNA-CN)"); ax.legend(frameon=False,fontsize=6,loc="center right"); ax.grid(color=GRID)
 sec=ax.secondary_xaxis("top",functions=(lambda r:r*150/3.1e9,lambda c:c*3.1e9/150)); sec.set_xlabel("Coverage (×)",fontsize=6.5); sec.tick_params(labelsize=6)
 lab(ax,"C  Counting error by read depth")
-ax=fig.add_subplot(gs[1,1]); ax.plot(e.reads,e.AUC_swab_saliva,"-o",color="#e07b39",ms=3,label="AUC swab vs saliva"); ax.plot(e.reads,e.spearman,"-s",color="#555",ms=3,label="ρ vs full depth")
-ax.set_xscale("log"); ax.set_ylim(0.3,1.02); ax.set_xlabel("Reads after thinning"); ax.legend(frameon=False,fontsize=6,loc="lower right"); ax.grid(color=GRID); lab(ax,"D  Stable down to ~50,000 reads")
+ax=fig.add_subplot(gs[1,1]); ax.plot(e.reads,e.spearman,"-s",color="#555",ms=3)
+ax.set_xscale("log"); ax.set_ylim(0.3,1.02); ax.set_xlabel("Reads after thinning"); ax.set_ylabel("Spearman ρ with full-depth values"); ax.grid(color=GRID); lab(ax,"D  Ranking after read thinning")
 q=pd.read_csv("results/qc_sim.csv"); C3={1.9:"#9b9b9b",2.6:"#257de0",4.4:"#e07b39"}
 ax=fig.add_subplot(gs[2,0]); ax2=fig.add_subplot(gs[2,1])
 for R_,gq in q.groupby("ratio"):
