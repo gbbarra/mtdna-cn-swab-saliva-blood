@@ -2,7 +2,7 @@
 
 Code and per-run data for the article *"Buccal Swabs Carry More Mitochondrial DNA Than Blood: A Within-Study Comparison of Public Sequencing Data"* (submitted to *Laboratory Medicine*).
 
-Archive DOI: **10.5281/zenodo.XXXXXXX** (filled in after upload)
+Archive DOI: [10.5281/zenodo.25606318](https://doi.org/10.5281/zenodo.25606318) (all versions)
 
 The study has 2 cohorts:
 
