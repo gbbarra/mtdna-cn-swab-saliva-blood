@@ -1,0 +1,11 @@
+Study,Strategy; sequencer,Blood fraction,n swab / saliva / blood,Swab/blood,Saliva/blood,Swab/saliva
+PRJNA965921 (12),Exome; HiSeq 4000,Buffy coat,24 / – / 25,8.25 (5.49–12.37),,
+PRJNA604582 (13),Exome; HiSeq 2500,Lymphocytes,16 / – / 22a,3.07 (1.61–5.87),,
+PRJNA1270758 (14),Exome; NovaSeq 6000,Whole blood,3 / – / 4,2.61 (0.93–7.35),,
+PRJNA375757 (15),Targetedb; HiSeq 2500,Whole blood,6 / – / 10c,1.89 (0.56–6.41),,
+PRJNA954345 (16),Exomed; NovaSeq 6000,Venous blood,– / 3 / 5,,0.71 (0.26–1.98),
+PRJNA523344 (17),WGS; HiSeq X,Not stated,4 / 4 / 4e,5.29 (3.13–8.96),1.52 (0.48–4.83),3.48 (1.26–9.59)
+PRJNA284338 (32),WGS; HiSeq 2000f,Not stated,– / 3 / 48,,1.82 (0.45–7.46),
+PRJNA1143955 (37),Long-read WGS; Sequel IIe,Not stated,2 / 2 / 2g,5.83 (0.42–80.65),3.21 (0.09–112.79),1.82 (0.72–4.62)
+Pooled,,,55 / 12 / 120,4.41 (2.56–7.59); I² 73%,1.65 (0.60–4.50); I² 70%,Not pooled
+"Pooled, without PRJNA965921",,,31 / 12 / 95,3.86 (2.24–6.68); I² 63%,,

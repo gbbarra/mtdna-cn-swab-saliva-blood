@@ -1,0 +1,26 @@
+Study,Strategy; sequencer,n swab / saliva / blood,Decision
+PRJNA965921,Exome; HiSeq 4000,24 / – / 26d,Included
+PRJNA604582,Exome; HiSeq 2500,16 / – / 42a,Included
+PRJNA1270758,Exome; NovaSeq 6000,3 / – / 4,Included
+PRJNA375757,Other; HiSeq 2500,6 / – / 10,Included
+PRJNA954345,Exome (deposited as WGS); NovaSeq 6000,– / 3 / 5,Included
+PRJNA523344,WGS; HiSeq X,4 / 4 / 5b,Included (also in the between-study cohort); blood of the unrelated reference donor not compared
+PRJNA284338,WGS; several sequencers,– / 3 / 100c,"Included, HiSeq 2000 runs (also in the between-study cohort)"
+PRJNA1143955,WGS (long read); Sequel IIe,2 / 2 / 2b,Included (Genome in a Bottle)
+PRJNA1037163,Targeted; NovaSeq 6000,13 / – / 13,Not measurable (median 3 chrM reads after NUMT filter)
+PRJNA1026521,Targeted; NovaSeq 6000,28 / – / 6,Not measurable (median 0 chrM reads)
+PRJNA1147596,Exome; NovaSeq 6000,5 / – / 39,Not measurable (median 0 chrM reads)
+PRJNA1501411,Exome; DNBSEQ-G400,10 / – / 10,Not measurable (median 0 chrM reads)
+PRJNA354690,Exome; HiSeq 2000,2 / – / 4,Not measurable (median 0 chrM reads)
+PRJNA283050,WGS (deposited); HiSeq 2000,– / 3 / 6,Read counts inconsistent with deposited strategy
+PRJNA598961,Exome; HiSeq 4000,20 / – / 26,Blood from patients with lymphoma
+PRJNA1236309,Targeted; NovaSeq 6000,17 / – / 9,Blood from patients with acute myeloid leukemia
+PRJNA448639,Exome; NextSeq 500,12 / – / 1,Fewer than 2 samples of 1 type
+PRJNA874483,Exome; HiSeq X Ten,2 / – / 1,Fewer than 2 samples of 1 type
+PRJNA600106,Targeted; NovaSeq 6000,6 / – / 1,Fewer than 2 samples of 1 type
+PRJNA831885,Targeted; NovaSeq 6000,1 / – / 13,Fewer than 2 samples of 1 type
+PRJNA839176,Targeted; NextSeq 500,1 / – / 2,Fewer than 2 samples of 1 type
+PRJNA470966,WGS; HiSeq 4000,– / 1 / 24,Fewer than 2 samples of 1 type
+PRJNA817409,WGS; HiSeq 2500,– / 6 / 1,Fewer than 2 samples of 1 type
+PRJNA883017,WGS; HiSeq 2500,– / 1 / 10,Fewer than 2 samples of 1 type
+PRJNA912635,Exome; HiSeq X Ten,5 / – / 5,"Oral leukoplakia biopsy, not swab"

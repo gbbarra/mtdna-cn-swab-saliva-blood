@@ -1,0 +1,33 @@
+bin/fmc_local.sh: line 15: fmc/SRR790168.txt: No such file or directory
+SRR790168 
+SRR793491 download_fail
+SRR790996 download_fail
+SRR791758 download_fail
+bin/fmc_local.sh: line 15: fmc/SRR794380.txt: No such file or directory
+SRR794380 
+SRR795693 download_fail
+SRR793069 download_fail
+SRR793567 download_fail
+SRR795556 download_fail
+SRR795862 download_fail
+SRR790003 download_fail
+SRR796484 download_fail
+SRR796121 download_fail
+SRR791545 download_fail
+SRR790560 download_fail
+ERR13718412 download_fail
+ERR13718407 download_fail
+ERR13718512 download_fail
+ERR13718474 download_fail
+ERR13718560 download_fail
+ERR13718459 download_fail
+ERR13718521 download_fail
+ERR13718572 download_fail
+ERR13718413 download_fail
+ERR13718463 download_fail
+ERR13718405 download_fail
+ERR13718529 download_fail
+ERR13718519 download_fail
+ERR13718406 download_fail
+ERR13718504 download_fail
+DONE

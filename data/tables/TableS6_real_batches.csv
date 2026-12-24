@@ -1,0 +1,8 @@
+Batch,Sample type,n,SD (log),"Single, ratio 1.9","Single, 2.6","Single, 4.4","Single, false alarm","Batch of 10, 1.9","Batch, 2.6","Batch, 4.4","Batch, false alarm"
+1000 Genomes,Blood,68,0.38,65%,71%,97%,1.9%,73%,>99%,100%,12.3%
+"KPGP, HiSeq X Ten",Blood,36,0.34,66%,87%,97%,2.5%,99%,100%,100%,0.6%
+"KPGP, Illumina HiSeq 2000",Blood,48,0.57,27%,46%,83%,3.7%,64%,97%,100%,0.5%
+PRJEB70516,Saliva,100,0.4,47%,71%,98%,4.2%,95%,100%,100%,1.0%
+PRJNA1055092,Swab,100,0.48,34%,62%,90%,6.0%,80%,99%,100%,1.1%
+PRJNA420511,Saliva,53,0.43,37%,63%,96%,6.2%,87%,>99%,100%,1.9%
+PRJNA470966,Blood,24,0.3,64%,96%,100%,8.1%,98%,100%,100%,6.0%

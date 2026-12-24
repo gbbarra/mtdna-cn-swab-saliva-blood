@@ -1,0 +1,13 @@
+ERR13718560 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 182.932	45.0135	0.492134	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/ERR13718529.txt: No such file or directory
+ERR13718529 
+ERR13718407 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 108.449	26.462	0.488008	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/ERR13718405.txt: No such file or directory
+ERR13718405 
+bin/fmc_local.sh: line 15: fmc/SRR796121.txt: No such file or directory
+SRR796121 
+SRR795556 download_fail
+SRR793567 download_fail
+SRR790560 download_fail
+SRR790996 download_fail
+DONE

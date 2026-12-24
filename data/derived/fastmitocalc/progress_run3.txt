@@ -1,0 +1,41 @@
+bin/fmc_local.sh: line 15: fmc/SRR790168.txt: No such file or directory
+SRR790168 
+bin/fmc_local.sh: line 15: fmc/SRR793491.txt: No such file or directory
+SRR793491 
+SRR790996 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 14.7924	1.52408	0.206063	3000000	1-22 
+SRR791758 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 37.4485	3.94145	0.2105	3000000	1-22 
+SRR794380 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 62.6312	5.23757	0.167251	3000000	1-22 
+SRR795693 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 62.9339	5.95612	0.189282	3000000	1-22 
+SRR793069 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 55.8066	5.26968	0.188855	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/SRR793567.txt: No such file or directory
+SRR793567 
+bin/fmc_local.sh: line 15: fmc/SRR795556.txt: No such file or directory
+SRR795556 
+SRR795862 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 63.8405	5.98515	0.187503	3000000	1-22 
+SRR790003 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 36.6821	2.57418	0.140351	3000000	1-22 
+SRR796484 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 50.5505	5.15627	0.204005	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/SRR796121.txt: No such file or directory
+SRR796121 
+SRR791545 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 59.9533	5.3744	0.179286	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/SRR790560.txt: No such file or directory
+SRR790560 
+ERR13718412 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 197.025	45.9305	0.466242	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/ERR13718407.txt: No such file or directory
+ERR13718407 
+ERR13718512 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 281.043	65.7057	0.467584	3000000	1-22 
+ERR13718474 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 207.556	47.5382	0.458076	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/ERR13718560.txt: No such file or directory
+ERR13718560 
+ERR13718459 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 218.232	48.0712	0.440551	3000000	1-22 
+ERR13718521 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 156.833	48.9058	0.623666	3000000	1-22 
+ERR13718572 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 388.675	79.8056	0.410655	3000000	1-22 
+ERR13718413 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 369.974	79.9281	0.432074	3000000	1-22 
+ERR13718463 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 296.744	62.0292	0.418065	3000000	1-22 
+bin/fmc_local.sh: line 15: fmc/ERR13718405.txt: No such file or directory
+ERR13718405 
+bin/fmc_local.sh: line 15: fmc/ERR13718529.txt: No such file or directory
+ERR13718529 
+ERR13718519 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 267.59	69.5351	0.519713	3000000	1-22 
+ERR13718406 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 228.321	35.683	0.312569	3000000	1-22 
+ERR13718504 mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage 389.421	58.0032	0.297895	3000000	1-22 
+DONE

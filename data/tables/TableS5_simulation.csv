@@ -1,0 +1,4 @@
+Swab/blood ratio,"Single sample, 5% false alarm","Single sample, 1% false alarm","Batch of 5, 1%","Batch of 10, 1%","Batch of 20, 1%"
+1.9 (smallest study ratio),39%,17%,68%,88%,96%
+2.6 (lower 95% confidence limit of the pooled ratio),70%,39%,94%,99%,>99%
+4.4 (pooled ratio),94%,80%,>99%,100%,100%

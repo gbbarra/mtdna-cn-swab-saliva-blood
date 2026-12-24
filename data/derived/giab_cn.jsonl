@@ -1,0 +1,9 @@
+{"run": "SRR32782085", "amostra": "UPN01_Blood", "mt_depth": 165.8, "chr21_depth": 35.4, "n_mt": 232, "n_chr21": 21937, "cn": 9.4, "pct_nao_alinhado": 1.03}
+{"run": "SRR32782084", "amostra": "UPN01_Saliva", "mt_depth": 328.2, "chr21_depth": 28.8, "n_mt": 473, "n_chr21": 19596, "cn": 22.8, "pct_nao_alinhado": 13.64}
+{"run": "SRR32782083", "amostra": "UPN01_Swab", "mt_depth": 646.1, "chr21_depth": 28.96, "n_mt": 888, "n_chr21": 18259, "cn": 44.6, "pct_nao_alinhado": 8.45}
+{"run": "SRR32782082", "amostra": "UPN01_Swab_SRE", "mt_depth": 489.7, "chr21_depth": 28.74, "n_mt": 935, "n_chr21": 22909, "cn": 34.1, "pct_nao_alinhado": 7.44}
+{"run": "SRR32782081", "amostra": "UPN02_Blood", "mt_depth": 290.8, "chr21_depth": 30.64, "n_mt": 590, "n_chr21": 25510, "cn": 19.0, "pct_nao_alinhado": 0.81}
+{"run": "SRR32782080", "amostra": "UPN02_Saliva", "mt_depth": 862.0, "chr21_depth": 21.36, "n_mt": 1810, "n_chr21": 22198, "cn": 80.7, "pct_nao_alinhado": 13.64}
+{"run": "SRR32782078", "amostra": "UPN02_Saliva_SRE_XS", "mt_depth": 917.4, "chr21_depth": 24.86, "n_mt": 1771, "n_chr21": 22781, "cn": 73.8, "pct_nao_alinhado": 15.31}
+{"run": "SRR32782079", "amostra": "UPN02_Swab", "mt_depth": 1736.8, "chr21_depth": 25.49, "n_mt": 3503, "n_chr21": 24674, "cn": 136.3, "pct_nao_alinhado": 6.15}
+{"run": "SRR32782077", "amostra": "UPN02_Swab_SRE_XS_Miro_WithElutionBuffer", "mt_depth": 1152.7, "chr21_depth": 27.46, "n_mt": 2126, "n_chr21": 23613, "cn": 84.0, "pct_nao_alinhado": 7.28}

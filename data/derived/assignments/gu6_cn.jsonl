@@ -1,0 +1,7 @@
+{"run": "SRR34539640", "tag": "PRJNA1291614", "reads": 199979, "idx_mt": 107, "idx_chr21": 3258, "cn_idx": 158.9, "mt": 103, "chr21": 2392, "mtDNA_cn_genoma": 208.4}
+{"run": "SRR34539641", "tag": "PRJNA1291614", "reads": 199985, "idx_mt": 101, "idx_chr21": 3131, "cn_idx": 156.1, "mt": 93, "chr21": 2265, "mtDNA_cn_genoma": 198.7}
+{"run": "SRR34539639", "tag": "PRJNA1291614", "reads": 199990, "idx_mt": 178, "idx_chr21": 3085, "cn_idx": 279.2, "mt": 172, "chr21": 2298, "mtDNA_cn_genoma": 362.2}
+{"run": "SRR34539637", "tag": "PRJNA1291614", "reads": 199981, "idx_mt": 102, "idx_chr21": 3130, "cn_idx": 157.7, "mt": 96, "chr21": 2310, "mtDNA_cn_genoma": 201.1}
+{"run": "SRR34539638", "tag": "PRJNA1291614", "reads": 199984, "idx_mt": 95, "idx_chr21": 3195, "cn_idx": 143.9, "mt": 90, "chr21": 2347, "mtDNA_cn_genoma": 185.6}
+{"run": "SRR3990320", "tag": "PRJNA335906", "reads": 199718, "idx_mt": 138, "idx_chr21": 3457, "cn_idx": 193.2, "mt": 125, "chr21": 2580, "mtDNA_cn_genoma": 234.4}
+{"run": "SRR8430280", "tag": "PRJNA470966", "reads": 199682, "idx_mt": 82, "idx_chr21": 2978, "cn_idx": 133.2, "mt": 78, "chr21": 2490, "mtDNA_cn_genoma": 151.6}

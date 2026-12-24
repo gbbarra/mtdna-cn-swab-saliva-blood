@@ -1,0 +1,23 @@
+Analysis,Contrast,Ratio (95% CI),P
+Main mixed model (n = 506),Swab / saliva,2.20 (1.38–3.51),<.001
+Main mixed model,Swab / blood,3.13 (1.95–5.03),<.001
+Main mixed model,Saliva / blood,1.42 (1.09–1.86),.01
+All 249 PRJEB70516 runs (n = 655),Swab / saliva,2.20 (1.38–3.51),<.001
+All 249 PRJEB70516 runs,Saliva / blood,1.42 (1.09–1.86),.01
+Library protocol as covariate,Swab / saliva,2.45 (1.53–3.92),<.001
+Without high-altitude populations,Swab / saliva,2.14 (1.32–3.48),.002
+Without altitude and Kawasaki studies,Swab / saliva,2.41 (1.50–3.87),<.001
+Without PCR / low-pass libraries,Swab / saliva,2.57 (1.60–4.12),—
+Without 1000 Genomes,Swab / saliva,2.00 (1.23–3.26),.005
+Without 1000 Genomes,Saliva / blood,1.35 (1.03–1.78),.03
+All autosomes as nuclear reference,Swab / saliva,2.29 (1.41–3.70),<.001
+All autosomes as nuclear reference,Saliva / blood,1.38 (1.05–1.82),.02
+Without PRJNA523344,Swab / saliva,1.03 (0.58–1.84),.91
+"Leave-one-study-out, other studies",Swab / saliva,2.00–2.49 (range),—
+Study-level meta-analysis (5 vs 13 studies),Swab / saliva,1.41 (0.73–2.73),—
+Study-level meta-analysis (5 vs 6 studies),Swab / blood,2.15 (0.93–5.00),—
+Study-level meta-analysis (13 vs 6 studies),Saliva / blood,1.52 (0.81–2.85),—
+Restricted to the 5 WGS studies with both saliva and blood,Saliva / blood,1.51 (1.11–2.06),.010
+"Within donor, PRJNA523344 (n = 4)",Swab / saliva,3.48 (1.26–9.59),.03
+"Within donor, PRJNA523344 (n = 4)",Swab / blood,5.29 (3.13–8.96),.002
+"Within donor, Genome in a Bottle (long reads)",Swab / saliva,1.96; 1.69,—

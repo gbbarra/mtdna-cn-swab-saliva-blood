@@ -1,0 +1,19 @@
+Study,Design,Platform; library,n,Counting,"mtDNA-CN, median (IQR)"
+PRJNA284338,Korean Personal Genome Project,"HiSeq 2000/X/4000, BGISEQ; Standard",Saliva 3; Blood 100,Reads,Saliva 297 (202–308); Blood 173 (114–241)
+PRJNA470966,Modern Aymara in an ancient-DNA study (Bolivia),HiSeq 4000/X; NR,Saliva 1; Blood 24,Reads,Saliva 152; Blood 203 (173–248)
+PRJNA523344,"DNA-source comparison, same donors (Canada)",HiSeq X; PCR-free,Swab 4; Saliva 4; Blood 5,Reads,Swab 496 (448–553); Saliva 131 (105–186); Blood 111 (77–120)
+PRJNA883017,"Cell-based NIPT, genomic DNA only",HiSeq 2500; Standard,Saliva 1; Blood 10,Reads,Saliva 429; Blood 182 (139–211)
+PRJNA817409,Human genomics (India),HiSeq 2500; Standard,Saliva 6; Blood 1,Reads,Saliva 103 (96–116); Blood 101
+PRJNA1055092,"Kawasaki disease, children (USA)",MGISEQ-2000; PCR-free,Swab 100,Reads,Swab 183 (142–238)
+PRJNA1297939,Tobacco/betel chewers (India),"HiSeq X; PCR, low-pass",Swab 12,Reads,Swab 120 (92–207)
+PRJEB109744,"Personal genome, commercial (Italy)",DNBSEQ-T7; NR,Swab 1,Reads,Swab 527
+PRJNA335906,Personal genome,HiSeq 2500; NR,Swab 1,Reads,Swab 234
+PRJEB70516,Low-pass population genomics (Lesotho/Namibia),"NovaSeq 6000; PCR, low-pass",Saliva 100,Reads,Saliva 242 (181–338)
+PRJNA420511,Population genomics (Tibet/Sherpa),HiSeq 2000; Standard,Saliva 53,Reads,Saliva 140 (104–180)
+PRJNA1291614,Loose anagen hair syndrome,NovaSeq 6000; PCR (KAPA Hyper),Saliva 5,Reads,Saliva 201 (199–208)
+PRJNA939726,"Autoimmunity (TNIP1), commercial",HiSeq X Ten; Standard,Saliva 3,Reads,Saliva 178 (148–242)
+PRJDB2759,Personal genome (Japan),HiSeq 2000; Standard,Saliva 1,Reads,Saliva 265
+PRJEB42491,WGS technical replicates,NovaSeq 6000; NR,Saliva 1,Reads,Saliva 176
+PRJNA223433,Personal genome,HiSeq 2000; Standard,Saliva 1,Reads,Saliva 411
+SRP008054,"Personal omics profiling, 1 volunteer (USA)",HiSeq 2000; NR,Saliva 1,Reads,Saliva 62
+1000G,"1000 Genomes, low coverage; whole-blood DNA (per run record)",HiSeq 2000; Standard,Blood 68,Reads,Blood 53 (47–60)

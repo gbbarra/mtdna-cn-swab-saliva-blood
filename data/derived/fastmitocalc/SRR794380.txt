@@ -1,0 +1,2 @@
+mt_copy_number_avg	mt_coverage	autosomal_coverage	actual basepairs covered by reads	chrom_used_for_autosomal_coverage
+62.6312	5.23757	0.167251	3000000	1-22

@@ -1,0 +1,14 @@
+{"run": "SRR34745865", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 28, "idx_chr21": 2864, "cn_idx": 47.3, "mt": 26, "chr21": 1998, "mtDNA_cn_genoma": 63.0}
+{"run": "SRR34745866", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 61, "idx_chr21": 2859, "cn_idx": 103.2, "mt": 54, "chr21": 1978, "mtDNA_cn_genoma": 132.1}
+{"run": "SRR34745867", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 17, "idx_chr21": 1577, "cn_idx": 52.2, "mt": 16, "chr21": 1108, "mtDNA_cn_genoma": 69.9}
+{"run": "SRR34745868", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 20, "idx_chr21": 1277, "cn_idx": 75.8, "mt": 19, "chr21": 944, "mtDNA_cn_genoma": 97.4}
+{"run": "SRR34745869", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 39, "idx_chr21": 2671, "cn_idx": 70.7, "mt": 34, "chr21": 1930, "mtDNA_cn_genoma": 85.2}
+{"run": "SRR34745870", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 52, "idx_chr21": 2843, "cn_idx": 88.5, "mt": 44, "chr21": 1983, "mtDNA_cn_genoma": 107.4}
+{"run": "SRR34745871", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 140, "idx_chr21": 3025, "cn_idx": 224.0, "mt": 118, "chr21": 2187, "mtDNA_cn_genoma": 261.1}
+{"run": "SRR34745872", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 105, "idx_chr21": 2100, "cn_idx": 241.9, "mt": 95, "chr21": 1590, "mtDNA_cn_genoma": 289.1}
+{"run": "SRR34745873", "tag": "PRJNA1297939|swab", "reads": 200000, "idx_mt": 36, "idx_chr21": 1426, "cn_idx": 122.2, "mt": 34, "chr21": 1029, "mtDNA_cn_genoma": 159.9}
+{"run": "SRR15987594", "tag": "PRJNA420511|saliva", "reads": 200000, "idx_mt": 53, "idx_chr21": 3193, "cn_idx": 80.3, "mt": 47, "chr21": 2168, "mtDNA_cn_genoma": 104.9}
+{"run": "SRR2069386", "tag": "PRJNA284338|saliva", "reads": 200000, "idx_mt": 138, "idx_chr21": 2509, "cn_idx": 266.2, "mt": 121, "chr21": 1972, "mtDNA_cn_genoma": 296.9}
+{"run": "SRR2069499", "tag": "PRJNA284338|saliva", "reads": 200000, "idx_mt": 56, "idx_chr21": 2946, "cn_idx": 92.0, "mt": 51, "chr21": 2292, "mtDNA_cn_genoma": 107.7}
+{"run": "SRR2069505", "tag": "PRJNA284338|saliva", "reads": 200000, "idx_mt": 164, "idx_chr21": 3105, "cn_idx": 255.6, "mt": 149, "chr21": 2257, "mtDNA_cn_genoma": 319.5}
+{"run": "SRR345593", "tag": "SRP008054|saliva", "reads": 200000, "idx_mt": 24, "idx_chr21": 2474, "cn_idx": 46.9, "mt": 23, "chr21": 1794, "mtDNA_cn_genoma": 62.0}
